@@ -1,2 +1,25 @@
-# cloud-campus-ideas
-A cloud-based idea for sharing university course materials
+# Cloud Campus Ideas Repository
+
+## Project Title
+Cloud-Based University Course Materials Sharing System
+
+## Problem Statement
+University students often face difficulties accessing course materials because files may be shared across different platforms or scattered among multiple sources. This can make it difficult to find the correct materials and keep them organised.
+
+## Proposed Idea
+We propose a shared cloud-based space for university course materials.
+
+- Organise materials by course and subject.
+- Allow students to access course files online.
+- Provide a central place for lecture notes and learning resources.
+- Make course materials easier to find and share.
+
+## Target Users
+- University students
+- University instructors
+- Teaching assistants
+
+## Expected Benefits
+- Easier access to course materials.
+- Better organisation of educational resources.
+- Improved collaboration between students and instructors.
