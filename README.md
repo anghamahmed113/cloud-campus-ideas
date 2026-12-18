@@ -10,9 +10,11 @@ University students often face difficulties accessing course materials because f
 We propose a shared cloud-based space for university course materials.
 
 - Organise materials by course and subject.
-- Allow students to access course files online.
-- Provide a central place for lecture notes and learning resources.
-- Make course materials easier to find and share.
+- Allow students to access course files online from anywhere.
+- Enable instructors to upload and share lecture notes and learning resources.
+- Keep all educational materials in one organised and easily accessible location.
+- Help students find and share course materials more efficiently.
+
 
 ## Target Users
 - University students
@@ -26,3 +28,8 @@ We propose a shared cloud-based space for university course materials.
   
 ## Project Scope
 This project focuses on proposing a cloud-based solution for sharing university course materials. It is a GitHub collaboration project, and no application development or cloud deployment is required.
+
+- **Easy Access:** Students can access course materials online from different locations.
+- **Better Organisation:** All educational resources are organised in one central place.
+- **Time Saving:** Students can find lecture notes and course files more quickly.
+- **Improved Collaboration:** Students and instructors can share educational resources more easily.
