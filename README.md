@@ -22,6 +22,12 @@ We propose a shared cloud-based space for university course materials.
 - Teaching assistants
 
 ## Expected Benefits
+- Easier access to course materials.
+- Better organisation of educational resources.
+- Improved collaboration between students and instructors.
+  
+## Project Scope
+This project focuses on proposing a cloud-based solution for sharing university course materials. It is a GitHub collaboration project, and no application development or cloud deployment is required.
 
 - **Easy Access:** Students can access course materials online from different locations.
 - **Better Organisation:** All educational resources are organised in one central place.
